@@ -18,7 +18,7 @@ import "./pocketdragon-tm-d0kS12XR.mjs";
 function PrivacyPage() {
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(LegalLayout, { children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx("h1", { className: "font-display text-3xl font-bold uppercase tracking-tight text-foreground mb-2", children: "Privacy Policy" }),
-    /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-xs uppercase tracking-[0.18em] text-foreground/50 mb-6", children: "Last updated: 14TH JULY 2026" }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-xs uppercase tracking-[0.18em] text-foreground/50 mb-6", children: "Last updated: 1 NOVEMBER 2026" }),
     /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "privacyDiv flex flex-col gap-10 text-sm leading-relaxed text-foreground/80", children: [
       /* @__PURE__ */ jsxRuntimeExports.jsx("section", { className: "leading-relaxed text-foreground/80", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { className: "text-md font-medium text-foreground mb-2", children: [
         "This Privacy Policy explains how ",
@@ -139,7 +139,7 @@ function PrivacyPage() {
       /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { children: [
         /* @__PURE__ */ jsxRuntimeExports.jsx("h2", { className: "text-base font-bold uppercase tracking-[0.12em] text-foreground mb-3", children: "11. Contact" }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { children: [
-          "For privacy-related questions, reach us at",
+          "If you have questions about this Privacy Policy or our data practices, please contact us at",
           " ",
           /* @__PURE__ */ jsxRuntimeExports.jsx("a", { href: "mailto:support@pocketdragon.in", className: "text-rust hover:opacity-75 transition-opacity", children: "support@pocketdragon.in" }),
           "."

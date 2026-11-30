@@ -184,7 +184,7 @@ function RootComponent() {
   const { queryClient } = Route$c.useRouteContext();
   return /* @__PURE__ */ jsxRuntimeExports.jsx(QueryClientProvider, { client: queryClient, children: /* @__PURE__ */ jsxRuntimeExports.jsx(Outlet, {}) });
 }
-const $$splitComponentImporter$b = () => import("./terms-CqGbugcS.mjs");
+const $$splitComponentImporter$b = () => import("./terms-Dr2j2Sst.mjs");
 const Route$b = createFileRoute("/terms")({
   head: () => ({
     links: [{
@@ -210,7 +210,7 @@ const Route$a = createFileRoute("/register")({
   }),
   component: lazyRouteComponent($$splitComponentImporter$a, "component")
 });
-const $$splitComponentImporter$9 = () => import("./privacy-DnSHASsj.mjs");
+const $$splitComponentImporter$9 = () => import("./privacy-4u8IYQwa.mjs");
 const Route$9 = createFileRoute("/privacy")({
   head: () => ({
     links: [{
