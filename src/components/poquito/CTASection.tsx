@@ -125,14 +125,14 @@ export function CTASection() {
   <StoreBadge
     icon={appStoreLogo}
     label="App Store"
-    sub="Now on"
+    sub="Download on"
     href="https://apps.apple.com/us/app/pocket-dragon-mahjong/id6808215426"
   />
 
   <StoreBadge
     icon={googlePlayLogo}
     label="Play Store"
-    sub="Now on"
+    sub="Download on"
     href="https://play.google.com/store/apps/details?id=com.app.poquito"
   />
 </div>
