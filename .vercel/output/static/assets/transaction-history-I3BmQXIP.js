@@ -1,0 +1,1 @@
+import{j as o}from"./index-Cf3rtkVK.js";import{D as t}from"./DashboardPage-BPxcWgak.js";import"./createLucideIcon-2Mlz2UQO.js";import"./pocketdragon-tm-BuFocJvG.js";import"./Footer-C5brb_oq.js";import"./dialog-BP-MuwYo.js";import"./button-CCD1eBTe.js";import"./mail-ByXN8JUD.js";const c=()=>o.jsx(t,{activeTab:"transactions"});export{c as component};
