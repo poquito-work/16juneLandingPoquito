@@ -21,7 +21,7 @@ function PrivacyPage() {
       </h1>
       {/* <p className="mb-2">Work in Progress Notice</p> */}
       <p className="text-xs uppercase tracking-[0.18em] text-foreground/50 mb-6">
-        Last updated: 14TH JULY 2026
+        Last updated: 1 NOVEMBER 2026
       </p>
 
       <div className="privacyDiv flex flex-col gap-10 text-sm leading-relaxed text-foreground/80">
@@ -199,7 +199,7 @@ function PrivacyPage() {
             11. Contact
           </h2>
           <p>
-            For privacy-related questions, reach us at{" "}
+            If you have questions about this Privacy Policy or our data practices, please contact us at{" "}
             <a href="mailto:support@pocketdragon.in" className="text-rust hover:opacity-75 transition-opacity">
               support@pocketdragon.in
             </a>.
